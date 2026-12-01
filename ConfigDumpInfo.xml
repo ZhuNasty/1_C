@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.ОстаткиНоменклатуры" id="1f818ef7-365f-4ff8-8729-c8ef6ca2e7a6" configVersion="105ed589395b834b9ff19ce51ce8d4cf00000000">
+			<Metadata name="AccumulationRegister.ОстаткиНоменклатуры.Dimension.Номенклатура" id="38138347-4f0e-40f2-8cb8-486e6cba16ac"/>
+			<Metadata name="AccumulationRegister.ОстаткиНоменклатуры.Dimension.Партия" id="48962da7-53cc-47c9-9cf0-d089a4b0705b"/>
+			<Metadata name="AccumulationRegister.ОстаткиНоменклатуры.Resource.Стоимость" id="751a61b5-fc63-45f8-b5b0-750e01f9f4b5"/>
+			<Metadata name="AccumulationRegister.ОстаткиНоменклатуры.Resource.Количество" id="c0717034-3a8f-4a09-9cda-278650a950fc"/>
+		</Metadata>
+		<Metadata name="Catalog.Контрагенты" id="d094e286-3193-4c49-9933-9249a1fc6694" configVersion="6542cdfa77da94418d36b8363d8b513800000000"/>
+		<Metadata name="Catalog.Номенклатура" id="db96d6d7-2268-4e6b-98ff-89a708892d32" configVersion="8679b23eb847404494254e6da8ec2bc800000000">
+			<Metadata name="Catalog.Номенклатура.Attribute.Услуга" id="9de23fef-8e9f-49e3-ac69-4498d0b21b00"/>
+		</Metadata>
+		<Metadata name="CommonModule.РаботаСДокументами" id="7a1d49c9-5439-4105-8ed6-bf8c37ffd1e4" configVersion="8c0c94a0fd278a44879342b95a1df70900000000"/>
+		<Metadata name="CommonModule.РаботаСДокументами.Module" id="7a1d49c9-5439-4105-8ed6-bf8c37ffd1e4.0" configVersion="a8bbc976f89dd644b262bba3fb4db7af00000000"/>
+		<Metadata name="Configuration.Конфигурация" id="8f404277-ef2e-40a6-889a-4236d148d702" configVersion="a8a21751856c264dbbb82c52335571ad00000000"/>
+		<Metadata name="Document.ПриходнаяНакладная" id="38b5808b-ae54-40b3-af2b-ceb20bb32427" configVersion="9fb90b2aaa51804e8599a8d1c3860c3800000000">
+			<Metadata name="Document.ПриходнаяНакладная.Attribute.Контрагент" id="0a94565a-eb41-4eaa-ad26-272aa5cba878"/>
+			<Metadata name="Document.ПриходнаяНакладная.TabularSection.СписокНоменклатуры.Attribute.Номенклатура" id="4050f536-9207-4340-86f3-0978559b1c91"/>
+			<Metadata name="Document.ПриходнаяНакладная.TabularSection.СписокНоменклатуры.Attribute.Цена" id="4f146fc8-a1d7-4a68-b47d-22fd5b54469b"/>
+			<Metadata name="Document.ПриходнаяНакладная.TabularSection.СписокНоменклатуры.Attribute.Количество" id="5627baee-8ab3-4796-960e-62a8c8a07af8"/>
+			<Metadata name="Document.ПриходнаяНакладная.Attribute.СуммаПоДокументу" id="9a4a4891-a981-4353-a717-75ffd9efc924"/>
+			<Metadata name="Document.ПриходнаяНакладная.TabularSection.СписокНоменклатуры" id="a1474a43-a96b-4cda-a0ec-2893f16cf146"/>
+			<Metadata name="Document.ПриходнаяНакладная.TabularSection.СписокНоменклатуры.Attribute.Сумма" id="e9071278-c6e7-4cf9-b91a-f44db1fdda2b"/>
+		</Metadata>
+		<Metadata name="Document.ПриходнаяНакладная.Form.ФормаДокумента" id="0620dc76-df7c-48f4-91b3-dba4b4f87277" configVersion="c5d048487fc8fa449c4cb68c753292f400000000"/>
+		<Metadata name="Document.ПриходнаяНакладная.Form.ФормаДокумента.Form" id="0620dc76-df7c-48f4-91b3-dba4b4f87277.0" configVersion="6aa771b57d65714a83aae9380931e03e00000000"/>
+		<Metadata name="Document.ПриходнаяНакладная.ObjectModule" id="38b5808b-ae54-40b3-af2b-ceb20bb32427.0" configVersion="261f9234a6db28468b4523dfaa5ff07600000000"/>
+		<Metadata name="Document.РасходнаяНакладная" id="88584461-0e7d-4578-89d2-d9684fad2e18" configVersion="7ff29147026d924fa140993cf5edeffd00000000">
+			<Metadata name="Document.РасходнаяНакладная.Attribute.УчетнаяПолитика" id="07c6299d-fdb2-4d87-bd7f-eb42c7b44d3c"/>
+			<Metadata name="Document.РасходнаяНакладная.TabularSection.СписокНоменклатуры.Attribute.Номенклатура" id="0860c49d-728e-4642-a4a6-893e9b363a3b"/>
+			<Metadata name="Document.РасходнаяНакладная.Attribute.Контрагент" id="0a4bbb71-8336-4c0d-afaf-aa6f106f9b0a"/>
+			<Metadata name="Document.РасходнаяНакладная.TabularSection.СписокНоменклатуры.Attribute.Цена" id="199773fa-0505-49d1-b7cc-33b9fcf49c34"/>
+			<Metadata name="Document.РасходнаяНакладная.Attribute.СуммаПоДокументу" id="1d1384d3-1521-48c0-a7d9-e46eeb68c1fa"/>
+			<Metadata name="Document.РасходнаяНакладная.TabularSection.Услуги.Attribute.Сумма" id="5fd43ce2-3c5d-48d2-beab-e60ecbaa747f"/>
+			<Metadata name="Document.РасходнаяНакладная.TabularSection.Услуги.Attribute.Цена" id="7841ddda-ce85-4da8-adae-7387c9a7d6ca"/>
+			<Metadata name="Document.РасходнаяНакладная.TabularSection.Услуги" id="9afa0220-845e-4909-a2cc-57518c2aefb8"/>
+			<Metadata name="Document.РасходнаяНакладная.Attribute.Партия" id="b17918ba-a27b-4b7a-9fb5-cd4fd28acf74"/>
+			<Metadata name="Document.РасходнаяНакладная.TabularSection.СписокНоменклатуры.Attribute.Количество" id="bd23d1db-b58f-4fe2-819b-4d7d6bac133e"/>
+			<Metadata name="Document.РасходнаяНакладная.TabularSection.СписокНоменклатуры" id="c49fe593-923b-4ad9-af6f-8c43a456668d"/>
+			<Metadata name="Document.РасходнаяНакладная.TabularSection.Услуги.Attribute.Количество" id="df4b56d2-ce4e-4867-bea8-0729dabe1c68"/>
+			<Metadata name="Document.РасходнаяНакладная.TabularSection.СписокНоменклатуры.Attribute.Сумма" id="e07df881-3dc2-4034-8874-7673bb8932db"/>
+			<Metadata name="Document.РасходнаяНакладная.TabularSection.Услуги.Attribute.Номенклатура" id="f2f6f8b8-c5ef-462e-b4d0-2be2203beebf"/>
+		</Metadata>
+		<Metadata name="Document.РасходнаяНакладная.AdditionalIndexes" id="88584461-0e7d-4578-89d2-d9684fad2e18.3" configVersion="d7e58306f424e84e90a21c5b9cd445ff00000000"/>
+		<Metadata name="Document.РасходнаяНакладная.Form.ФормаДокумента" id="9dc8d44f-e435-4b3c-8912-c4fb92fd2b20" configVersion="3799923b7b8a0a41aee3e816ca805b8300000000"/>
+		<Metadata name="Document.РасходнаяНакладная.Form.ФормаДокумента.Form" id="9dc8d44f-e435-4b3c-8912-c4fb92fd2b20.0" configVersion="215bdd039547834e8a29ebef75ad056800000000"/>
+		<Metadata name="Document.РасходнаяНакладная.Help" id="88584461-0e7d-4578-89d2-d9684fad2e18.1" configVersion="0916c2d5eb301b419ece13ea0855165c00000000"/>
+		<Metadata name="Document.РасходнаяНакладная.ManagerModule" id="88584461-0e7d-4578-89d2-d9684fad2e18.2" configVersion="00ff00e123ec9443a582752f02e9409e00000000"/>
+		<Metadata name="Document.РасходнаяНакладная.ObjectModule" id="88584461-0e7d-4578-89d2-d9684fad2e18.0" configVersion="e128a3af634aab49924bf833829d63f700000000"/>
+		<Metadata name="Enum.УчетнаяПолитика" id="42015991-7e86-4d7e-87bd-4043d0766792" configVersion="702a0a8ae6d13947991d9b188f6000d700000000">
+			<Metadata name="Enum.УчетнаяПолитика.EnumValue.ЛИФО" id="54a64d9e-929f-4459-8122-94a139382472"/>
+			<Metadata name="Enum.УчетнаяПолитика.EnumValue.ФИФО" id="c2909754-7749-4a0c-9d25-386cc03f159c"/>
+		</Metadata>
+		<Metadata name="InformationRegister.УчетнаяПолитика" id="eabe25c9-ead7-46bf-b7cd-8e2426690352" configVersion="29a50ba80722f2419edd61aaa470741700000000">
+			<Metadata name="InformationRegister.УчетнаяПолитика.Resource.ТипСписания" id="1c4f2b52-18b9-442e-8f7c-10717da86c0f"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="42d2e04d-4a9a-41b7-8886-ea00c09f3ca5" configVersion="a1e47188097e134094c061e172bbb24a00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
